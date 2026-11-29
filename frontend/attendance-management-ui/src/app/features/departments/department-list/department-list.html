@@ -1,0 +1,62 @@
+<div class="container">
+
+  <div class="header">
+    <h2>Department Management</h2>
+
+    <a routerLink="/departments/create" class="add-button">
+      + Add Department
+    </a>
+  </div>
+
+  @if (isLoading) {
+    <p>Loading departments...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error">{{ errorMessage }}</p>
+  }
+
+  @if (!isLoading && departments.length === 0 && !errorMessage) {
+    <p>No departments found.</p>
+  }
+
+  @if (departments.length > 0) {
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Department Name</th>
+          <th>Description</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (department of departments; track department.departmentId) {
+          <tr>
+            <td>{{ department.departmentId }}</td>
+
+            <td>{{ department.departmentName }}</td>
+
+            <td>{{ department.description || '-' }}</td>
+
+            <td>
+              <button
+                class="edit-button"
+                (click)="editDepartment(department.departmentId)">
+                Edit
+              </button>
+
+              <button
+                class="delete-button"
+                (click)="deleteDepartment(department.departmentId)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+
+</div>

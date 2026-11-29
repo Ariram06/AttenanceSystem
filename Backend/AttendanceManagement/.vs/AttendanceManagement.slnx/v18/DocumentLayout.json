@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\services\\implementation\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\services\\implementation\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\services\\interface\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\services\\interface\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\attendancemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\attendancemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\repositories\\implementation\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\repositories\\implementation\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\repositories\\interface\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\repositories\\interface\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|c:\\ariram\\attendancemanagementsystem\\backend\\attendancemanagement\\attendancemanagement.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A93029C-464F-4031-AA9F-83DA3B6A7DE7}|AttendanceManagement.API\\AttendanceManagement.API.csproj|solutionrelative:attendancemanagement.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Program.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Program.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAewC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:12:23.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:12:07.147Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Services\\Implementation\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Services\\Implementation\\DepartmentService.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Services\\Implementation\\DepartmentService.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Services\\Implementation\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:11:32.76Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\appsettings.json",
+              "RelativeToolTip": "AttendanceManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T05:57:35.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Services\\Interface\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Services\\Interface\\IDepartmentService.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Services\\Interface\\IDepartmentService.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Services\\Interface\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:10:46.472Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T05:55:21.871Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Repositories\\Interface\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Repositories\\Interface\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Repositories\\Interface\\IDepartmentRepository.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Repositories\\Interface\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:00:16.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Repositories\\Implementation\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Repositories\\Implementation\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Repositories\\Implementation\\DepartmentRepository.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Repositories\\Implementation\\DepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T06:03:01.374Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AttendanceManagement.API",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\AttendanceManagement.API.csproj",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\AttendanceManagement.API.csproj",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\AttendanceManagement.API.csproj",
+              "RelativeToolTip": "AttendanceManagement.API\\AttendanceManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T05:59:15.062Z",
+              "EditorCaption": "",
+              "OwnerCaption": "AttendanceManagement.API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\DTOs\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\DTOs\\DepartmentDto.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\DTOs\\DepartmentDto.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\DTOs\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T05:54:18.775Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement.API\\Models\\Department.cs",
+              "ToolTip": "C:\\Ariram\\AttendanceManagementSystem\\Backend\\AttendanceManagement\\AttendanceManagement.API\\Models\\Department.cs",
+              "RelativeToolTip": "AttendanceManagement.API\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T05:52:59.382Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
