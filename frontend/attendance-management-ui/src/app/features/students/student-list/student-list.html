@@ -1,0 +1,64 @@
+<div class="container">
+
+  <div class="header">
+    <h2>Student Management</h2>
+
+    <a routerLink="/students/create" class="add-btn">
+      + Add Student
+    </a>
+  </div>
+
+  @if (isLoading) {
+    <p>Loading students...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error">{{ errorMessage }}</p>
+  }
+
+  @if (!isLoading && students.length === 0 && !errorMessage) {
+    <p>No students found. Add your first student!</p>
+  }
+
+  @if (!isLoading && students.length > 0) {
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Department</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (student of students; track student.studentId) {
+          <tr>
+            <td>{{ student.studentId }}</td>
+            <td>{{ student.studentName }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.phone || '-' }}</td>
+            <td>{{ student.departmentName || '-' }}</td>
+
+            <td>
+              <button
+                class="edit-btn"
+                (click)="editStudent(student.studentId)">
+                Edit
+              </button>
+
+              <button
+                class="delete-btn"
+                (click)="deleteStudent(student.studentId)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+
+</div>

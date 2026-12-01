@@ -224,4 +224,4 @@ C:\Ariram\AttendanceManagementSystem\Backend\AttendanceManagement\AttendanceMana
 C:\Ariram\AttendanceManagementSystem\Backend\AttendanceManagement\AttendanceManagement.API\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Ariram\AttendanceManagementSystem\Backend\AttendanceManagement\AttendanceManagement.API\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Ariram\AttendanceManagementSystem\Backend\AttendanceManagement\AttendanceManagement.API\obj\Debug\net10.0\compressed\nxdpcyzsm4-{0}-fg184leway-fg184leway.gz
-C:\Ariram\AttendanceManagementSystem\Backend\AttendanceManagement\AttendanceManagement.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Ariram\AttendanceManagementSystem\backend\AttendanceManagement\AttendanceManagement.API\obj\Debug\net10.0\AttendanceManagement.API.sourcelink.json

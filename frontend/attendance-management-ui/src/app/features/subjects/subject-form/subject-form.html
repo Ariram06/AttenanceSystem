@@ -1,0 +1,113 @@
+
+<div class="form-container">
+
+  <div class="form-header">
+    <h2>{{ isEditMode ? 'Edit Subject' : 'Add New Subject' }}</h2>
+    <p>
+      {{ isEditMode
+        ? 'Update the subject information.'
+        : 'Enter the details to create a new subject.' }}
+    </p>
+  </div>
+
+  @if (loading && isEditMode) {
+    <p class="status-message">Loading subject details...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error-message">{{ errorMessage }}</p>
+  }
+
+  <form [formGroup]="subjectForm" (ngSubmit)="onSubmit()">
+
+    <!-- Subject Name -->
+    <div class="form-group">
+      <label for="subjectName">Subject Name</label>
+
+      <input
+        id="subjectName"
+        type="text"
+        formControlName="subjectName"
+        placeholder="Enter subject name"
+      />
+
+      @if (
+        subjectForm.get('subjectName')?.touched &&
+        subjectForm.get('subjectName')?.invalid
+      ) {
+        <small class="validation-error">
+          Subject name is required (maximum 100 characters).
+        </small>
+      }
+    </div>
+
+    <!-- Subject Code -->
+    <div class="form-group">
+      <label for="subjectCode">Subject Code</label>
+
+      <input
+        id="subjectCode"
+        type="text"
+        formControlName="subjectCode"
+        placeholder="Example: CS101"
+      />
+
+      @if (
+        subjectForm.get('subjectCode')?.touched &&
+        subjectForm.get('subjectCode')?.invalid
+      ) {
+        <small class="validation-error">
+          Subject code is required (maximum 20 characters).
+        </small>
+      }
+    </div>
+
+    <!-- Department Dropdown -->
+    <div class="form-group">
+      <label for="departmentId">Department</label>
+
+      <select
+        id="departmentId"
+        formControlName="departmentId"
+      >
+        <option value="">Select Department</option>
+
+        @for (department of departments; track department.departmentId) {
+          <option [value]="department.departmentId">
+            {{ department.departmentName }}
+          </option>
+        }
+      </select>
+
+      @if (
+        subjectForm.get('departmentId')?.touched &&
+        subjectForm.get('departmentId')?.invalid
+      ) {
+        <small class="validation-error">
+          Please select a department.
+        </small>
+      }
+    </div>
+
+    <!-- Form Actions -->
+    <div class="form-actions">
+
+      <button
+        type="submit"
+        class="submit-btn"
+        [disabled]="loading"
+      >
+        {{ loading
+          ? 'Please wait...'
+          : (isEditMode ? 'Update Subject' : 'Create Subject') }}
+      </button>
+
+      <a routerLink="/subjects" class="cancel-btn">
+        Cancel
+      </a>
+
+    </div>
+
+  </form>
+
+</div>

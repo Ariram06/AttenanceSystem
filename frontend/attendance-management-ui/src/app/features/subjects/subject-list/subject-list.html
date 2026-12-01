@@ -1,0 +1,73 @@
+
+<div class="page-container">
+
+  <div class="header">
+    <div>
+      <h2>Subject Management</h2>
+      <p>Manage subjects and their departments.</p>
+    </div>
+
+    <a routerLink="/subjects/create" class="add-btn">
+      + Add Subject
+    </a>
+  </div>
+
+  @if (loading) {
+    <p class="status-message">Loading subjects...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error-message">{{ errorMessage }}</p>
+  }
+
+  @if (!loading && !errorMessage) {
+
+    @if (subjects.length === 0) {
+      <p class="status-message">No subjects found. Add your first subject.</p>
+    }
+    @else {
+      <div class="table-container">
+
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Subject Name</th>
+              <th>Subject Code</th>
+              <th>Department</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            @for (subject of subjects; track subject.subjectId) {
+              <tr>
+                <td>{{ subject.subjectId }}</td>
+                <td>{{ subject.subjectName }}</td>
+                <td>{{ subject.subjectCode }}</td>
+                <td>{{ subject.departmentName || 'N/A' }}</td>
+
+                <td class="actions">
+                  <button
+                    class="edit-btn"
+                    (click)="editSubject(subject.subjectId)">
+                    Edit
+                  </button>
+
+                  <button
+                    class="delete-btn"
+                    (click)="deleteSubject(subject.subjectId)">
+                    Delete
+                  </button>
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+
+      </div>
+    }
+
+  }
+
+</div>
